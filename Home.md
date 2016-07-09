@@ -8,7 +8,13 @@ A Web application designed to store archive files, use Oracle, Java, with the de
 
 Reverse engineering of 3D models, had using Geomagic,Solidworks
 
-Company's Web site, which some of the less technical.
-
-Is responsible for the maintenance of Office IT infrastructure, including switches, routers, and VPN,VoIP Gateway.
+Responsible for the maintenance of Office IT infrastructure, including switches, routers, and VPN,VoIP Gateway.
 Windows, Ubuntu, CentOS desktops and servers are very good at.
+
+Company's Web site, which focuses on the art, not much technical work.
+
+You can contact me using 15711022309, or email Rehn@Berlin.com.
+
+Good luck.
+
+  
