@@ -1,6 +1,6 @@
 You come here, thanks for this.
 
-Construction of this external page in order to save time, because many people will not or cannot come here, or if you cannot read English.
+Construction of this external page in order to save time, because many people will not or cannot come here.
 
 Here is my experience.
 
