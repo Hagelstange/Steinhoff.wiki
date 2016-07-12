@@ -13,7 +13,7 @@ Windows, Ubuntu, CentOS desktops and servers are very good at.
 
 Company's Web site, which focuses on the art, not much technical work.
 
-You can contact me using 15711022309, or email rehn@Berlin.com.
+You can contact me using 15711022309, or email rehn@berlin.com.
 
 Good luck.
 
